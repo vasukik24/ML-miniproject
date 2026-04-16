@@ -1,0 +1,16 @@
+app_type,frequency,time_of_day,user_interaction,label
+WhatsApp,15,morning,1,1
+Instagram,25,night,0,0
+Gmail,5,morning,1,1
+YouTube,20,night,0,0
+LinkedIn,3,afternoon,1,1
+WhatsApp,18,evening,1,1
+Instagram,30,night,0,0
+Gmail,4,morning,1,1
+YouTube,22,night,0,0
+LinkedIn,2,afternoon,1,1
+WhatsApp,10,evening,1,1
+Instagram,28,night,0,0
+Gmail,6,morning,1,1
+YouTube,19,night,0,0
+LinkedIn,3,afternoon,1,1
